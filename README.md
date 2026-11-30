@@ -91,7 +91,7 @@ PS: I'm a voidyume and selective towards my F/O'S, I don't harm doubles, but I w
 
 I also have uncontrollable outburts and I have anger issues! But don't worry, I'm safe to interact unless if my name has DNIUCF! My choices of interest is something people shouldn't know if they're sensitive towards my topics. If ever you're on my DNI and yet so you interact with me, I'll consider it as an single interaction only, if I ever find out you're on my DNI List, you'll be blocked temporarily or to permanent. I also block freely but to who has already blocked me before I do, I can still see you all, somewhere!
 
-I'm on a break, but feel free to text me on my DMS, or through via ATAbook. I don't care if you either threath or harass me in my atabook, the chats will just get deleted anyways! If ever You spot me on game, That only means I'm checking on my friends, Do not approach, that Is! And To the people whom Unfriended, ghosted or left me without a reason, I'm sorry but we can no longer Talk anymore!
+
 
 
 </details>
