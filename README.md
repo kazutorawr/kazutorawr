@@ -40,7 +40,9 @@ dni winbre/WBK pls
   
 [Angel](https://github.com/fashLon)
 <br>
-[Bon](https://github.com/CookirBonBon)
+[Specter](https://github.com/ghostly-sorrows)
+<br>
+[Bon](https://github.com/CookieBonBon)
 <br>
 [Mikio](https://github.com/Mikio-Sano)
 <br>
@@ -79,11 +81,11 @@ dni winbre/WBK pls
 <details>
   <summary> ⠀  About Me </summary>
 
-  # Before You Approach!
+  ##### Before You Approach!
 
 My social interaction is highly drained so surely I will barely talk unless we're friended! And also, please don't abandon or ghost me when I need support and comfort, or randomly leaving me in confusion without confronting me! I need confrontation first before any doings, it really helps me whenever someone is suffering because of me and my stupid useless self! I don't really care if you take inspo on my skins, just not that badly! Plus, don't copy them or colorpick! If I ever caught you, be prepared for some silly call out post! (Not really silly but I will shame you for that!)
 
-# About Me!
+###### About Me!
 
 Hi There! You might know me as the name Bri, Anonymous or likely Nameless IRL! You may call me by my kins or any nicknames! (I don't tolerate offensive or innapropriate ones) I'm a minor, And I'm pessimistic, I have trust issues and mild hallucinations + paranoia, I can also get from giddy to violent and blunt when I'm on my moodswings! ^_^ Please be patient with me and through my reactions though I mean no harm. I'm very whimsical as you can see, if ever I act immature or childish towards you than to everyone, means I definetly trust you!
 
