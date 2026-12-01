@@ -1,11 +1,11 @@
 
 <p align="center">
-
-<img width="736" height="747" alt="19406" src="https://github.com/user-attachments/assets/b861e157-920d-4e8a-9e31-a5554878fc48" />
+  
+<img width="735" height="797" alt="20544" src="https://github.com/user-attachments/assets/29610f19-a1cc-4a47-be07-831ea1a6e6b1" />
 
 <div align="center">
 
-###### Me when you ghost me Btw! /whimsy
+###### Cute silly guy! (Astro Royale)
   
 ###### Closest Oomfs
  
