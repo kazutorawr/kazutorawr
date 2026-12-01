@@ -44,7 +44,7 @@ dni winbre/WBK pls
 <br>
 [Bon](https://github.com/CookieBonBon)
 <br>
-[Mikio](https://github.com/Mikio-Sano)
+[Mikio](https://github.com/MikioSano)
 <br>
 [Fuyon](https://github.com/B1TTER-PUPP3T)
 <br>
