@@ -18,6 +18,8 @@ dni winbre/WBK pls
 
 [Ი𐑼ּ](https://github.com/lovesickobsession)
 
+I go for a lot of Nicknames, by the way!
+I go by Bri, Anon, Nameless, Riel, Brie, Aki, Sascha or Kazutora! ^_^
 
 <table>
 <tr>
