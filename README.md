@@ -30,11 +30,11 @@ I go by Bri, Anon, Nameless, Riel, Brie, Aki, Sascha or Kazutora! ^_^
 
 <td width="50%" align="center" valign="top">
       
-  <sub>Kazutora's</sub>
-  <sub><sub>♡ Shiro's</sub></sub>
+  <sub>Kazutora</sub>
+  <sub><sub>YumeKin</sub></sub>
 
-  <sub>Takashi's</sub>
-  <sub><sub>♡ Kaori's</sub></sub>
+  <sub>Takashi</sub>
+  <sub><sub>ComfYume</sub></sub>
 
 </details>
 <details>
@@ -73,7 +73,7 @@ I go by Bri, Anon, Nameless, Riel, Brie, Aki, Sascha or Kazutora! ^_^
 [2](https://github.com/AFTERPAlN)
 [3](https://github.com/butcheredvanity)
 [4](https://github.com/bloodbathed)
-[5](https://github.com/pinkvalley)
+[5](https://github.com/19o5)
 [6](https://github.com/YuriKitten)
 [7](https://github.com/lierzxkichi)
 
