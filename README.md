@@ -4,30 +4,28 @@
 <p align="center">
   
 <img width="736" height="736" alt="22134" src="https://github.com/user-attachments/assets/49a2835e-c4ed-44ed-bfbc-d66420ec2557" />   
-"It's better to be hurt than to hurt others."  <img src="https://file.garden/aWtFkJBUcCX5nFW2/tumblr_7ea6550dfcc2bcbf2472484ee0f86d22_215e40f6_75.gif" width=35> <img width="70" height="70" alt="22147" src="https://github.com/user-attachments/assets/f0ab7e54-93cf-4d49-a72d-e11f4ad2010a" />
-
-
+"It's better to be hurt than to hurt others."  <img src="https://file.garden/aWtFkJBUcCX5nFW2/tumblr_7ea6550dfcc2bcbf2472484ee0f86d22_215e40f6_75.gif" width=35> 
 
 <div align="center">
 
 
-<img src="https://file.garden/aWtFkJBUcCX5nFW2/tumblr_6a57f1bb936dc059d8fbb5df6bcac0bf_a4afda44_250.gif" width=32> March Of The Dead
- 
-[Ren](https://github.com/hirofvmi) , [Kem](https://github.com/k3m-kem)‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎  ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎ ‎ ‎  [Sam](https://github.com/nnagito) , [Dreamy](https://github.com/dreamloby) 
+<img src="https://file.garden/aWtFkJBUcCX5nFW2/tumblr_6a57f1bb936dc059d8fbb5df6bcac0bf_a4afda44_250.gif" width=52> [Ren](https://github.com/hirofvmi) , [Kem](https://github.com/k3m-kem)‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎  ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎ ‎ ‎  [Sam](https://github.com/nnagito) , [Dreamy](https://github.com/dreamloby) 
  
   ![](https://komarev.com/ghpvc/?username=bloodbatheds&color=212121&label=Tenjiku)
 
 dni winbre/WBK for a Moment
 
-<a href="https://github.com/lovesickobsession"><img src="https://github.com/user-attachments/assets/7b0f364a-a532-4bad-87f6-50d49134a31a" alt="Me"/></a>
+<a href="https://github.com/lovesickobsession"><img src="https://github.com/user-attachments/assets/eca322ee-f64f-4b24-9781-135c49637672" alt="Me"/></a>
 
 <img width="150" height="20" alt="22148" src="https://github.com/user-attachments/assets/f257bf6f-706e-4240-bd41-182f8ca6d783" />
-<img width="97" height="57" alt="22149" src="https://github.com/user-attachments/assets/eca322ee-f64f-4b24-9781-135c49637672" />
-<img width="150" height="20" alt="22150" src="https://github.com/user-attachments/assets/d6b83558-0d36-45aa-8b07-ac3935f7028c" />
+
+Hello IWExtremeCau My Rentry + Straw is unfinished
+
+
 <img width="97" height="57" alt="22151" src="https://github.com/user-attachments/assets/8de8909b-33e5-42f7-9635-84db4af961a6" />
 <img width="97" height="57" alt="22152" src="https://github.com/user-attachments/assets/7e4394d8-9f3c-4df5-882f-c11fb72d2fe5" />
 <img width="97" height="57" alt="22153" src="https://github.com/user-attachments/assets/6c1f155b-7380-4703-8cca-42d20ddafd58" />
-<img width="97" height="55" alt="22154" src="https://github.com/user-attachments/assets/2713a6b1-1452-4297-937f-a6e7685abda9" />
+
 
 
 
