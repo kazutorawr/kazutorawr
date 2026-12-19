@@ -9,9 +9,9 @@
 <div align="center">
 
 
-<img src="https://file.garden/aWtFkJBUcCX5nFW2/tumblr_6a57f1bb936dc059d8fbb5df6bcac0bf_a4afda44_250.gif" width=52> [Ren](https://github.com/hirofvmi) , [Kem](https://github.com/k3m-kem)‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎ ‎‎ ‎ ‎ ‎ ‎ ‎  ‎  ‎ ‎‎ ‎ ‎ ‎ ‎ ‎‎ ‎ ‎  ‎ ‎‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎  ‎ ‎ ‎ ‎  [Sam](https://github.com/nnagito) , [Dreamy](https://github.com/dreamloby) 
- 
-  ![](https://komarev.com/ghpvc/?username=bloodbatheds&color=212121&label=Tenjiku)
+<img src="https://file.garden/aWtFkJBUcCX5nFW2/tumblr_6a57f1bb936dc059d8fbb5df6bcac0bf_a4afda44_250.gif" width=52>
+
+  ![](https://komarev.com/ghpvc/?username=bloodbatheds&color=212121&label=Death)
 
 dni winbre/WBK for a Moment
 
@@ -47,7 +47,15 @@ Hello IWExtremeCau My Rentry + Straw is unfinished
 </details>
 <details>
   <summary> Friends </summary> 
-  
+
+[Ren](https://github.com/hirofvmi)
+<br>
+[Kem](https://github.com/k3m-kem)
+<br>‎
+[Sam](https://github.com/nnagito)
+<br>
+[Dreamy](https://github.com/dreamloby)
+<br>
 [Angel](https://github.com/fashLon)
 <br>
 [Specter](https://github.com/ghostly-sorrows)
