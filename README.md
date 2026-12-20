@@ -19,8 +19,7 @@ dni winbre/WBK for a Moment
 
 <img width="150" height="20" alt="22148" src="https://github.com/user-attachments/assets/f257bf6f-706e-4240-bd41-182f8ca6d783" />
 
-Hello IWExtremeCau My Rentry + Straw is unfinished
-
+Hello IWExtremeCau I block FREELY friends or not and I extremely hate those Tut skins get away from me 
 
 <img width="97" height="57" alt="22151" src="https://github.com/user-attachments/assets/8de8909b-33e5-42f7-9635-84db4af961a6" />
 <img width="97" height="57" alt="22152" src="https://github.com/user-attachments/assets/7e4394d8-9f3c-4df5-882f-c11fb72d2fe5" />
