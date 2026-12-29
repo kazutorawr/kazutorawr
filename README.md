@@ -36,7 +36,7 @@ Mannnn Chifuyu lucky as Hell brah Kazutora booboo die die die
 <details>
   <summary> Friends </summary> 
 
-[Ren](https://github.com/hirofvmi)
+[Ren](https://github.com/octopusdevil)
 <br>
 [Kem](https://github.com/k3m-kem)
 <br>‎
@@ -77,7 +77,7 @@ Mannnn Chifuyu lucky as Hell brah Kazutora booboo die die die
 [2](https://github.com/AFTERPAlN)
 [3](https://github.com/butcheredvanity)
 [4](https://github.com/bloodbathed)
-[5](https://github.com/19o5)
+[5](https://github.com/corpseveil)
 [6](https://github.com/YuriKitten)
 [7](https://github.com/lierzxkichi)
 
