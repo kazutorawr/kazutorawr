@@ -36,7 +36,7 @@ Mannnn Chifuyu lucky as Hell brah Kazutora booboo die die die
 <details>
   <summary> Friends </summary> 
 
-[Ren](https://github.com/octopusdevil)
+[Ren](https://github.com/octopusdeviI)
 <br>
 [Kem](https://github.com/k3m-kem)
 <br>‎
