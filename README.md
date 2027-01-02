@@ -3,18 +3,13 @@
   
 <p align="center">
   
-<img width="447" height="447" alt="22872" src="https://github.com/user-attachments/assets/70812656-876e-4b2b-844b-94c960897574" />
 
-
-<div align="center">
-
-Mannnn Chifuyu lucky as Hell brah Kazutora booboo die die die
+<img width="736" height="745" alt="23505" src="https://github.com/user-attachments/assets/43484816-2e36-40a6-826f-593d6f6f243b" />
 
 <div align="center">
+  
+*My* __Angel!__
 
-<img width="97" height="57" alt="22151" src="https://github.com/user-attachments/assets/8de8909b-33e5-42f7-9635-84db4af961a6" />
-<img width="97" height="57" alt="22152" src="https://github.com/user-attachments/assets/7e4394d8-9f3c-4df5-882f-c11fb72d2fe5" />
-<img width="97" height="57" alt="22153" src="https://github.com/user-attachments/assets/6c1f155b-7380-4703-8cca-42d20ddafd58" />
 
 
   <table>
